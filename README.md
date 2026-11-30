@@ -1,0 +1,1 @@
+# ScopeGuard_Lite
